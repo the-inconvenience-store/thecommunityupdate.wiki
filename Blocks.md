@@ -13,6 +13,7 @@ Crafted by combining a Bookshelf with any Button (Shapeless).
 ![bookshelf button recipe](https://i.imgur.com/xzPjEy5.png)
 
 ## Torch Lever
+![](https://i.imgur.com/dMktWWe.gifv)
 Crafted by combining a Torch with a Lever (Shapeless).
 ![torch lever recipe](https://i.imgur.com/wtMJIN0.png)
 
