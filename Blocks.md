@@ -1,4 +1,3 @@
-# Blocks
 Documents the blocks added by The Community Update, as well as their uses and recipes.
 
 ## Redstone Utilities
@@ -42,5 +41,5 @@ A highly configurable block that increases the spawn rates of Mobs on top of it.
 
 By default, Vexed Earth will die under sunlight and naturally spread to other dirt blocks.
 
-As of 1.14.4-0.0.3, to create Vexed Earth, simply hold shift and right-click a dirt block. 
+As of 1.14.4-0.0.3, to create Vexed Earth, simply hold shift and right-click a dirt block with a Wither Rose. 
 ![vexed earth](https://i.imgur.com/XoNuPDU.png)
