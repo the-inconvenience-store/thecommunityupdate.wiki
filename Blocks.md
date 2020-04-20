@@ -2,7 +2,8 @@
 
 ## Redstone
 ### Inverted Redstone Lamp
-![inverted redstone lamp](https://i.imgur.com/Othds8P.gif)
+![inverted redstone lamp on](https://i.imgur.com/nb3J1Wo.png)
+![inverted redstone lamp](https://i.imgur.com/n5xurRi.png)
 Crafted by combining a Redstone Lamp with a Redstone Torch (Shapeless).
 ![inverted Redstone lamp crafting](https://i.imgur.com/zJMJjSb.png)
 
