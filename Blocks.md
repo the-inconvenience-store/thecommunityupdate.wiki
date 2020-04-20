@@ -2,27 +2,32 @@
 
 ## Redstone
 ### Inverted Redstone Lamp
+Emits light until powered.
 ![inverted redstone lamp on](https://i.imgur.com/nb3J1Wo.png)
 ![inverted redstone lamp](https://i.imgur.com/n5xurRi.png)
 Crafted by combining a Redstone Lamp with a Redstone Torch (Shapeless).
 ![inverted Redstone lamp crafting](https://i.imgur.com/zJMJjSb.png)
 
 ### Bookshelf Lever
+A hidden book lever in a bookshelf.
 ![bookshelf lever](https://i.imgur.com/IN4SCPJ.gif)
 Crafted by combining a Bookshelf and a Lever (Shapeless).
 ![bookshelf lever recipe](https://i.imgur.com/3Y0wf81.png)
 
 ### Bookshelf Button
+A hidden book button in a bookshelf.
 ![bookshelf button](https://i.imgur.com/RZw61sJ.gif)
 Crafted by combining a Bookshelf with any Button (Shapeless).
 ![bookshelf button recipe](https://i.imgur.com/xzPjEy5.png)
 
 ### Torch Lever
+A hidden lever disguised as a torch.
 ![torch lever](https://i.imgur.com/dMktWWe.gif)
 Crafted by combining a Torch with a Lever (Shapeless).
 ![torch lever recipe](https://i.imgur.com/wtMJIN0.png)
 
 ### Torch Button
+A hidden button disguised as a torch.
 ![torch button](https://i.imgur.com/7BUZzpJ.gif)
 Crafted by combining a Torch with any Button (Shapeless).
 ![torch button recipe](https://i.imgur.com/UmKqom6.png)
