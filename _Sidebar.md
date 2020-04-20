@@ -1,2 +1,3 @@
 [**Blocks**](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks)
-- [Redstone Utilities](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks#redstone)
+- [Redstone](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks#redstone-utilities)
+- [Utilities](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks#utilities)
