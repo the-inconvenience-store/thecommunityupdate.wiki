@@ -37,6 +37,8 @@ Crafted by combining a Torch with any Button (Shapeless).
 ### Vexed Earth
 ![vexed earth spawning](https://i.imgur.com/YwDPXg5.gif)
 A highly configurable block that increases the spawn rates of Mobs on top of it. The colour can be changed in the client config, and many other options can be changed in the server config (located in your world folder).
+
 By default, Vexed Earth will die under sunlight and naturally spread to other dirt blocks.
+
 As of 1.14.4-0.0.3, to create Vexed Earth, simply hold shift and right-click a dirt block. 
 ![vexed earth](https://i.imgur.com/XoNuPDU.png)
