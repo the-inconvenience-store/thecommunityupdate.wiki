@@ -1,6 +1,8 @@
 # Blocks
+Documents the blocks added by The Community Update, as well as their uses and recipes.
 
-## Redstone
+## Redstone Utilities
+
 ### Inverted Redstone Lamp
 Emits light until powered.
 ![inverted redstone lamp on](https://i.imgur.com/nb3J1Wo.png)
@@ -32,7 +34,7 @@ A hidden button disguised as a torch.
 Crafted by combining a Torch with any Button (Shapeless).
 ![torch button recipe](https://i.imgur.com/UmKqom6.png)
 
-## Misc.
+## Utilities
 
 ### Vexed Earth
 ![vexed earth spawning](https://i.imgur.com/YwDPXg5.gif)
