@@ -46,3 +46,9 @@ As of 1.14.4-0.0.3, to create Vexed Earth, simply hold shift and right-click a d
 
 You can customise the blocks Vexed Earth will spread too, and also blacklist entities through Data Packs.
 The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/communityupdate/tags/entity_types/blacklisted.json`.
+
+## Decorative Blocks
+
+### Concrete Stairs
+![concrete stairs](https://i.imgur.com/JVJefhx.png)
+Can be crafted with any colour of concrete in a crafting table or stonecutter.
