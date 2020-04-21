@@ -43,3 +43,6 @@ By default, Vexed Earth will die under sunlight and naturally spread to other di
 
 As of 1.14.4-0.0.3, to create Vexed Earth, simply hold shift and right-click a dirt block with a Wither Rose. 
 ![vexed earth](https://i.imgur.com/XoNuPDU.png)
+
+You can customise the blocks Vexed Earth will spread too, and also blacklist entities through Data Packs.
+The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/communityupdate/tags/entity_types/blacklisted.json`.
