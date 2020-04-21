@@ -51,4 +51,8 @@ The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/commu
 
 ### Concrete Stairs
 ![concrete stairs](https://i.imgur.com/JVJefhx.png)
-Can be crafted with any colour of concrete in a crafting table or stonecutter.
+It can be crafted with any colour of concrete in a crafting table or stonecutter.
+
+## Concrete Slabs
+![concrete slabs](https://i.imgur.com/Ksczpvc.png)
+It can be crafted with any colour of concrete in a crafting table or stonecutter.
