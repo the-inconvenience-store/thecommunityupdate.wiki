@@ -48,7 +48,7 @@ You can customise the blocks Vexed Earth will spread too, and also blacklist ent
 The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/communityupdate/tags/entity_types/blacklisted.json`.
 
 ### Landmark (WIP)
-~[landmark](https://i.imgur.com/K6uwF9U.png)
+![landmark](https://i.imgur.com/K6uwF9U.png)
 A basic chunk loader.
 
 ## Decorative Blocks
