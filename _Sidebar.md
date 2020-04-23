@@ -6,3 +6,5 @@
 [**Items**](https://github.com/ReconCubed/thecommunityupdate/wiki/Items)
 
 [**Commands**](https://github.com/ReconCubed/thecommunityupdate/wiki/Commands)
+
+[**Config**](https://github.com/ReconCubed/thecommunityupdate/wiki/Config)
