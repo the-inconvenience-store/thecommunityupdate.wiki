@@ -1,3 +1,10 @@
+## Client Config
+The client config is located in `config/communityupdate-client.toml`
+
+### color
+The color of Vexed Earth. 
+**DEFAULT**: `#CC00FF`
+
 ## Server Config
 The server config for your world is located in your world's folder, in `serverconfig/communityupdate-server.toml`.
 
