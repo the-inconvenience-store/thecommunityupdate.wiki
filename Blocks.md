@@ -68,4 +68,4 @@ It can be crafted with any colour of concrete in a crafting table or stonecutter
 
 ### Paths
 ![paths](https://i.imgur.com/CxJprSJ.png)
-Can be placed using a [Bag of Pebbles]()
+Can be placed using a [Bag of Pebbles](https://github.com/ReconCubed/thecommunityupdate/wiki/Items#bag-of-pebbles) on the ground. The path has multiple variants, adding to the 'randomness' of the path.
