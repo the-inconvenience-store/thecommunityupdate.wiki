@@ -3,6 +3,6 @@
 - [Utilities](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks#utilities)
 - [Decorative](https://github.com/ReconCubed/thecommunityupdate/wiki/Blocks#decorative-blocks)
 
-[**Commands**](https://github.com/ReconCubed/thecommunityupdate/wiki/Commands)
-
 [**Items**](https://github.com/ReconCubed/thecommunityupdate/wiki/Items)
+
+[**Commands**](https://github.com/ReconCubed/thecommunityupdate/wiki/Commands)
