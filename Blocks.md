@@ -53,7 +53,9 @@ A basic chunk loader.
 
 ### Wishing Well (WIP)
 ![well crafting](https://i.imgur.com/ufMXANT.png)
+
 A craftable, portable, infinite water source!
+
 ![wishing well](https://i.imgur.com/b86yPmp.png)
 
 ## Decorative Blocks
