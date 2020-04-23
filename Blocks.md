@@ -51,6 +51,11 @@ The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/commu
 ![landmark](https://i.imgur.com/K6uwF9U.png)
 A basic chunk loader.
 
+### Wishing Well (WIP)
+![well crafting](https://i.imgur.com/ufMXANT.png)
+A craftable, portable, infinite water source!
+![wishing well](https://i.imgur.com/b86yPmp.png)
+
 ## Decorative Blocks
 
 ### Concrete Stairs
@@ -60,3 +65,7 @@ It can be crafted with any colour of concrete in a crafting table or stonecutter
 ### Concrete Slabs
 ![concrete slabs](https://i.imgur.com/Ksczpvc.png)
 It can be crafted with any colour of concrete in a crafting table or stonecutter.
+
+### Paths
+![paths](https://i.imgur.com/CxJprSJ.png)
+Can be placed using a [Bag of Pebbles]()
