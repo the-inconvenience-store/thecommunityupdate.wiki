@@ -12,6 +12,14 @@ The server config for your world is located in your world's folder, in `serverco
 Enables/disables XP & rare loot drops from mobs, regardless if a player kills them or not.
 **DEFAULT**: `true`
 
+### fishNetMinTickTime
+The minimum time in ticks between fishing attempts in a fishing net.
+**DEFAULT**: `1000`
+
+### fishNetMaxTickTime
+The maximum time in ticks between fishing attempts in a fishing net.
+**DEFAULT**: `3000`
+
 ### minTickTime
 The minimum time between mob spawn on Vexed Earth in ticks.
 **DEFAULT**: `50`
