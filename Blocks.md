@@ -51,12 +51,24 @@ The paths are `data/communityupdate/tags/blocks/spreadable.json` and `data/commu
 ![landmark](https://i.imgur.com/K6uwF9U.png)
 A basic chunk loader.
 
+![landmark recipe](https://i.imgur.com/EIZIWwj.png)
+
+### Fishing Net
+![fishing net](https://i.imgur.com/tvjI4qV.png)
+
+The Fishing Net will occasionally pick-up some kind of fishing loot. To use the Fishing Net, you must put a Fishing Rod in the left-most slot. All enchantments will apply, such as Unbreaking, Lure, and Luck of the Sea. However, Mending will not.
+
+The minimum and maximum duration between fishing can be configured in the server config file.
+
+![fishing net crafting](https://i.imgur.com/7T4pY5U.png)
+
 ### Wishing Well (WIP)
-![well crafting](https://i.imgur.com/ufMXANT.png)
+![wishing well](https://i.imgur.com/b86yPmp.png)
 
 A craftable, portable, infinite water source!
 
-![wishing well](https://i.imgur.com/b86yPmp.png)
+![well crafting](https://i.imgur.com/ufMXANT.png)
+
 
 ## Decorative Blocks
 
