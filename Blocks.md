@@ -57,6 +57,9 @@ A basic chunk loader.
 ![fishing net](https://i.imgur.com/tvjI4qV.png)
 
 The Fishing Net will occasionally pick-up some kind of fishing loot. To use the Fishing Net, you must put a Fishing Rod in the left-most slot. All enchantments will apply, such as Unbreaking, Lure, and Luck of the Sea. However, Mending will not.
+The Fishing Net must be surrounded by water, and waterlogged, to operate.
+
+You can hopper in fishing rods from the top, and hopper out the contents through the bottom.
 
 The minimum and maximum duration between fishing can be configured in the server config file.
 
