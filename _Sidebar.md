@@ -7,4 +7,6 @@
 
 [**Commands**](https://github.com/ReconCubed/thecommunityupdate/wiki/Commands)
 
+[**Tweaks**](https://github.com/ReconCubed/thecommunityupdate/wiki/Tweaks)
+
 [**Config**](https://github.com/ReconCubed/thecommunityupdate/wiki/Config)
