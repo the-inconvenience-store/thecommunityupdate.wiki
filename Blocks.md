@@ -70,7 +70,7 @@ The minimum and maximum duration between fishing can be configured in the server
 
 A craftable, portable, infinite water source!
 
-![well crafting](https://i.imgur.com/ufMXANT.png)
+![well crafting](https://i.imgur.com/Da2FINV.png)
 
 
 ## Decorative Blocks
