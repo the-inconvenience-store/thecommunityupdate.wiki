@@ -63,7 +63,7 @@ You can hopper in fishing rods from the top, and hopper out the contents through
 
 The minimum and maximum duration between fishing can be configured in the server config file.
 
-![fishing net crafting](https://i.imgur.com/7T4pY5U.png)
+![fishing net crafting](https://i.imgur.com/uc5YFuu.png)
 
 ### Wishing Well (WIP)
 ![wishing well](https://i.imgur.com/b86yPmp.png)
